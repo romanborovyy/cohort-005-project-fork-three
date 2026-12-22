@@ -68,6 +68,7 @@ name: Agent — Review A Pull Request
 on:
   pull_request:
     types: [labeled]
+  workflow_dispatch:
 
 # A ceiling on the GITHUB_TOKEN, which only checks the code out. Reading the
 # PR and the ticket, pushing the fixes, posting the verdict and the inline
